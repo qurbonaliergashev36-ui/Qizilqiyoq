@@ -1,0 +1,2 @@
+# Qizilqiyoq
+MFY UCHUN
